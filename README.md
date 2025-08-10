@@ -127,7 +127,7 @@ File_sharing/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/ReddyRohith-E/File_Sharing_App.git
+git clone https://github.com/MachireddyGariMonika/File_Sharing_App.git
 cd File_Sharing_App
 ```
 
